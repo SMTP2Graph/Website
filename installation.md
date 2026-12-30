@@ -2,6 +2,12 @@
 
 ## Install on Windows
 
+## Quick setup
+
+1. Start powershell as Admin
+2. Run command `irm https://www.smtp2graph.com/Install-SMTP2Graph.ps1 | iex`
+3. Follow steps (all steps will create the App registration, Install the latest version and setup the minimal config file, everything you need to get started).
+
 ### Using installer
 
 1. Download the latest `.msi` file from [Github](https://github.com/SMTP2Graph/SMTP2Graph/releases)
