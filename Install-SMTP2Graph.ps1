@@ -441,7 +441,7 @@ function Show-MultiSelectMenu {
         }
 
         Write-Host ($Title.PadRight([Math]::Max(1, [Console]::WindowWidth - 1))) -ForegroundColor Cyan
-        Write-Host ('Use ↑/↓ to navigate, [Space] to select, [A] to toggle all, [Enter] to confirm, [Esc] to cancel'.PadRight([Math]::Max(1, [Console]::WindowWidth - 1))) -ForegroundColor DarkGray
+        Write-Host ('Use Up/Down to navigate, [Space] to select, [A] to toggle all, [Enter] to confirm, [Esc] to cancel'.PadRight([Math]::Max(1, [Console]::WindowWidth - 1))) -ForegroundColor DarkGray
         Write-Host (''.PadRight([Math]::Max(1, [Console]::WindowWidth - 1)))
 
         for ($i = 0; $i -lt $items.Count; $i++) {
